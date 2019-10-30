@@ -1,5 +1,6 @@
-Þorgrímur Starri 
+Þorgrímur Starri
+Verk1 
 Verkefni 3 
 
- * [Verkefni 3.1 Arduino hulstur]
- * [Verkefni 3.2 Geymslukassi]
+ * Verkefni 3.1 Arduino hulstur
+ * Verkefni 3.2 Geymslukassi
